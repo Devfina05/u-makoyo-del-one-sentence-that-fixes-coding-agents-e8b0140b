@@ -1,0 +1,1 @@
+{"description":"Writes one system-prompt sentence that closes the verification loop for AI coding agents.","license":"MIT","main":"main.ts","name":"one-sentence-that-fixes-coding-agents","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
